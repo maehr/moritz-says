@@ -522,10 +522,9 @@ def _():
     <p>I am a historian of technology. I study how computers change institutions and everyday life,
     especially in Swiss public administration and migration governance. I am a Research Associate in
     Digital History at the <a href="https://www.hist.unibe.ch/">Department of History</a> of the
-    <a href="https://www.unibe.ch/index_eng.html">University of Bern</a> and an Information and Library
-    Science Specialist with
-    <a href="https://ethz.ch/staffnet/en/organisation/departments/eth-library/research-support-services/research-analytics-service.html">Research Analytics Services</a>
-    at <a href="https://ethz.ch/en.html">ETH Zurich</a>, where I also earned my doctorate.
+    <a href="https://www.unibe.ch/index_eng.html">University of Bern</a> and an Associate Researcher in
+    Digital Humanities at the University of Bern. I earned my doctorate at
+    <a href="https://ethz.ch/en.html">ETH Zurich</a>.
     I teach digital history and critical AI literacy, and I build open tools for working with
     historical sources.</p>
     <p>More at <a href="https://moritzmaehr.ch/">moritzmaehr.ch</a>, including my
